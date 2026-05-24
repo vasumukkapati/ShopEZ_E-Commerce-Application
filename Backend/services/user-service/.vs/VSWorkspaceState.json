@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Data",
+    "\\DTOs",
+    "\\Models",
+    "\\Services",
+    "\\Tests\\ControllerTest",
+    "\\Tests\\ServiceTest"
+  ],
+  "SelectedNode": "\\DTOs\\LoginDto.cs",
+  "PreviewInSolutionExplorer": false
+}
